@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Digital Forensics: How Government-Level Investigators Examine a Computer Step by Step](https://spyboy.blog/2026/12/02/digital-forensics-how-government-level-investigators-examine-a-computer-step-by-step/)
 - [Using a Cyber Café or Public Computer? 15 Security Rules to Protect Your Accounts](https://spyboy.blog/2026/12/01/using-a-cyber-cafe-or-public-computer-15-security-rules-to-protect-your-accounts/)
 - [How to Find a Missing Person Using OSINT: 30+ Tools, Search Techniques and Global Resources](https://spyboy.blog/2026/11/30/how-to-find-a-missing-person-using-osint-30-tools-search-techniques-and-global-resources/)
 - [Your Smartwatch Knows More Than Your Steps — How Fitness Trackers Can Reveal Your Private Life](https://spyboy.blog/2026/11/29/your-smartwatch-knows-more-than-your-steps-how-fitness-trackers-can-reveal-your-private-life/)
 - [Your Windows PC Could Be Remembering Everything You Do — What Is Windows Recall?](https://spyboy.blog/2026/11/28/your-windows-pc-could-be-remembering-everything-you-do-what-is-windows-recall/)
-- [How Easy Is It to Hack a Government Website? What Hackers Look for First — and Why You Might Never Know Your Data Was Stolen](https://spyboy.blog/2026/11/27/how-easy-is-it-to-hack-a-government-website-what-hackers-look-for-first-and-why-you-might-never-know-your-data-was-stolen/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
