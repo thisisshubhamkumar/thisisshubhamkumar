@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Should India Ban X &lpar;Twitter&rpar;? When Free Speech Becomes a Weapon of Digital Warfare](https://spyboy.blog/2026/12/05/should-india-ban-x-twitter-disinformation-cybersecurity/)
 - [Deploying a FastAPI Application with PostgreSQL: A Practical Step-by-Step Guide](https://spyboy.blog/2026/12/04/deploying-a-fastapi-application-with-postgresql-a-practical-step-by-step-guide/)
 - [Your Website Can Be Hijacked Without Hacking the Server: Domain and DNS Attacks Explained](https://spyboy.blog/2026/12/04/your-website-can-be-hijacked-without-hacking-the-server-domain-and-dns-attacks-explained/)
 - [Your New Website Is Live… But Is It Secure? What Bug Bounty Hunters Look For and How Developers Can Protect It](https://spyboy.blog/2026/12/03/your-new-website-is-live-but-is-it-secure-what-bug-bounty-hunters-look-for-and-how-developers-can-protect-it/)
 - [Digital Forensics: How Government-Level Investigators Examine a Computer Step by Step](https://spyboy.blog/2026/12/02/digital-forensics-how-government-level-investigators-examine-a-computer-step-by-step/)
-- [Using a Cyber Café or Public Computer? 15 Security Rules to Protect Your Accounts](https://spyboy.blog/2026/12/01/using-a-cyber-cafe-or-public-computer-15-security-rules-to-protect-your-accounts/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
