@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Your Bank Card Never Leaves Your Hand. So How Are Hackers Making Payments With It?](https://spyboy.blog/2026/12/08/your-bank-card-never-leaves-your-hand-so-how-are-hackers-making-payments-with-it/)
 - [A Video of a Celebrity Promises to Make You Rich. It’s an AI Deepfake Designed to Steal Your Money.](https://spyboy.blog/2026/12/07/a-video-of-a-celebrity-promises-to-make-you-rich-its-an-ai-deepfake-designed-to-steal-your-money/)
 - [The Wi-Fi at the Airport Might Be Fake: How Hackers Create Evil Twin Networks to Spy on You](https://spyboy.blog/2026/12/06/the-wi-fi-at-the-airport-might-be-fake-how-hackers-create-evil-twin-networks-to-spy-on-you/)
 - [Should India Ban X &lpar;Twitter&rpar;? When Free Speech Becomes a Weapon of Digital Warfare](https://spyboy.blog/2026/12/05/should-india-ban-x-twitter-disinformation-cybersecurity/)
 - [Deploying a FastAPI Application with PostgreSQL: A Practical Step-by-Step Guide](https://spyboy.blog/2026/12/04/deploying-a-fastapi-application-with-postgresql-a-practical-step-by-step-guide/)
-- [Your Website Can Be Hijacked Without Hacking the Server: Domain and DNS Attacks Explained](https://spyboy.blog/2026/12/04/your-website-can-be-hijacked-without-hacking-the-server-domain-and-dns-attacks-explained/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
