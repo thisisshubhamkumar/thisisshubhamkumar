@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [What Is Browser Fingerprinting? How Websites Track You Without Cookies](https://spyboy.blog/2026/12/13/what-is-browser-fingerprinting-how-websites-track-you-without-cookies/)
 - [Turn Your Pendrive Into an Offline AI Assistant: Complete Step-by-Step Setup Guide](https://spyboy.blog/2026/12/12/turn-your-pendrive-into-an-offline-ai-assistant-complete-step-by-step-setup-guide/)
 - [Neko: Run Your Own Self-Hosted Virtual Browser Using Docker and WebRTC](https://spyboy.blog/2026/12/11/neko-run-your-own-self-hosted-virtual-browser-using-docker-and-webrtc/)
 - [Your Inbox Is Suddenly Flooded With Password Reset Emails — Is Someone Trying to Hack You?](https://spyboy.blog/2026/12/10/your-inbox-is-suddenly-flooded-with-password-reset-emails-is-someone-trying-to-hack-you/)
 - [Your Browser Extension Could Be Spying on You — Even If You Downloaded It From the Official Store](https://spyboy.blog/2026/12/09/your-browser-extension-could-be-spying-on-you-even-if-you-downloaded-it-from-the-official-store/)
-- [Your Bank Card Never Leaves Your Hand. So How Are Hackers Making Payments With It?](https://spyboy.blog/2026/12/08/your-bank-card-never-leaves-your-hand-so-how-are-hackers-making-payments-with-it/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
