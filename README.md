@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [HappyWan vs Happy Horse 1.1: What Can You Make With Each?](https://spyboy.blog/2026/12/17/happywan-vs-happy-horse-1-1-what-can-you-make-with-each/)
 - [AI Is Putting Internet Security Under Pressure — Is Your Bank and Private Data Still Safe?](https://spyboy.blog/2026/12/16/ai-is-putting-internet-security-under-pressure-is-your-bank-and-private-data-still-safe/)
 - [Your Favorite Shopping Website Could Be Stealing Your Card Details — Even If It’s 100% Legitimate](https://spyboy.blog/2026/12/15/your-favorite-shopping-website-could-be-stealing-your-card-details-even-if-its-100-legitimate/)
 - [A Fake CAPTCHA Can Hack Your PC — The ClickFix Attack That Tricks You Into Infecting Yourself](https://spyboy.blog/2026/12/14/a-fake-captcha-can-hack-your-pc-the-clickfix-attack-that-tricks-you-into-infecting-yourself/)
 - [What Is Browser Fingerprinting? How Websites Track You Without Cookies](https://spyboy.blog/2026/12/13/what-is-browser-fingerprinting-how-websites-track-you-without-cookies/)
-- [Turn Your Pendrive Into an Offline AI Assistant: Complete Step-by-Step Setup Guide](https://spyboy.blog/2026/12/12/turn-your-pendrive-into-an-offline-ai-assistant-complete-step-by-step-setup-guide/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
