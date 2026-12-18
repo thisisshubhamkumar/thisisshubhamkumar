@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Your Android TV Box Could Be Working for Hackers Without You Knowing — The GreedyRat Botnet Explained](https://spyboy.blog/2026/12/18/your-android-tv-box-could-be-working-for-hackers-without-you-knowing-the-greedyrat-botnet-explained/)
 - [Your Android Phone Could Be Streaming Its Screen to Hackers Without You Knowing](https://spyboy.blog/2026/12/17/your-android-phone-could-be-streaming-its-screen-to-hackers-without-you-knowing/)
 - [HappyWan vs Happy Horse 1.1: What Can You Make With Each?](https://spyboy.blog/2026/12/17/happywan-vs-happy-horse-1-1-what-can-you-make-with-each/)
 - [AI Is Putting Internet Security Under Pressure — Is Your Bank and Private Data Still Safe?](https://spyboy.blog/2026/12/16/ai-is-putting-internet-security-under-pressure-is-your-bank-and-private-data-still-safe/)
 - [Your Favorite Shopping Website Could Be Stealing Your Card Details — Even If It’s 100% Legitimate](https://spyboy.blog/2026/12/15/your-favorite-shopping-website-could-be-stealing-your-card-details-even-if-its-100-legitimate/)
-- [A Fake CAPTCHA Can Hack Your PC — The ClickFix Attack That Tricks You Into Infecting Yourself](https://spyboy.blog/2026/12/14/a-fake-captcha-can-hack-your-pc-the-clickfix-attack-that-tricks-you-into-infecting-yourself/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
