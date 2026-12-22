@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Hiding Your Screen Won’t Save You Anymore: How AI Is Secretly Cracking Phone PINs, Handwriting, and Silent Video](https://spyboy.blog/2026/12/22/hiding-your-screen-wont-save-you-anymore-how-ai-is-secretly-cracking-phone-pins-handwriting-and-silent-video/)
 - [That Work-From-Home Job Offer Could Be a Trap — How Fake Recruiters Steal Your Identity Using AI](https://spyboy.blog/2026/12/21/that-work-from-home-job-offer-could-be-a-trap-how-fake-recruiters-steal-your-identity-using-ai/)
 - [You Clicked Transfer, Your Bank Showed the Right Details… But Hackers Changed Where Your Money Went](https://spyboy.blog/2026/12/20/you-clicked-transfer-your-bank-showed-the-right-details-but-hackers-changed-where-your-money-went/)
 - [You Installed an AI Plugin. It May Be Stealing Your Passwords — The Hidden Malware Threat in AI Agent Skills](https://spyboy.blog/2026/12/19/you-installed-an-ai-plugin-it-may-be-stealing-your-passwords-the-hidden-malware-threat-in-ai-agent-skills/)
 - [Your Android TV Box Could Be Working for Hackers Without You Knowing — The GreedyRat Botnet Explained](https://spyboy.blog/2026/12/18/your-android-tv-box-could-be-working-for-hackers-without-you-knowing-the-greedyrat-botnet-explained/)
-- [Your Android Phone Could Be Streaming Its Screen to Hackers Without You Knowing](https://spyboy.blog/2026/12/17/your-android-phone-could-be-streaming-its-screen-to-hackers-without-you-knowing/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
