@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Hackers Just Turned Supermarket Freezers Into Fire Hazards — How Cyberattacks Hit the Physical World](https://spyboy.blog/2026/12/25/hackers-just-turned-supermarket-freezers-into-fire-hazards-how-cyberattacks-hit-the-physical-world/)
 - [Just Previewing an Email or File Can Trigger a Windows Hack — Inside December 2026’s Massive Patch Tuesday](https://spyboy.blog/2026/12/24/december-2026-patch-tuesday-hyper-v-exchange-preview-pane/)
 - [Your AI Coding Tool Is Running a Backdoor on Your PC — The MCP Server Vulnerability Crisis Explained](https://spyboy.blog/2026/12/23/mcp-server-vulnerability-crisis-cve-2026-33032-cve-2026-76404/)
 - [Hiding Your Screen Won’t Save You Anymore: How AI Is Secretly Cracking Phone PINs, Handwriting, and Silent Video](https://spyboy.blog/2026/12/22/hiding-your-screen-wont-save-you-anymore-how-ai-is-secretly-cracking-phone-pins-handwriting-and-silent-video/)
 - [That Work-From-Home Job Offer Could Be a Trap — How Fake Recruiters Steal Your Identity Using AI](https://spyboy.blog/2026/12/21/that-work-from-home-job-offer-could-be-a-trap-how-fake-recruiters-steal-your-identity-using-ai/)
-- [You Clicked Transfer, Your Bank Showed the Right Details… But Hackers Changed Where Your Money Went](https://spyboy.blog/2026/12/20/you-clicked-transfer-your-bank-showed-the-right-details-but-hackers-changed-where-your-money-went/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
