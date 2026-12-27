@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Audit Any Local AI/MCP Setup in 10 Minutes &lpar;Hands-On Lab + Free Checklist&rpar;](https://spyboy.blog/2026/12/28/how-to-audit-any-local-ai-mcp-setup-in-10-minutes-hands-on-lab-free-checklist/)
+- [Hackers Stopped Breaking Into Companies — They Just Hijack the Plugins You Already Trust](https://spyboy.blog/2026/12/27/supply-chain-attacks-2026-trusted-plugins-oauth-npm/)
 - [Stop Using AI Like a Chatbot. Build Your Own Team of AI Agents Instead.](https://spyboy.blog/2026/12/26/stop-using-ai-like-a-chatbot-build-your-own-team-of-ai-agents-instead/)
 - [Hackers Just Turned Supermarket Freezers Into Fire Hazards — How Cyberattacks Hit the Physical World](https://spyboy.blog/2026/12/25/hackers-just-turned-supermarket-freezers-into-fire-hazards-how-cyberattacks-hit-the-physical-world/)
 - [Just Previewing an Email or File Can Trigger a Windows Hack — Inside December 2026’s Massive Patch Tuesday](https://spyboy.blog/2026/12/24/december-2026-patch-tuesday-hyper-v-exchange-preview-pane/)
-- [Your AI Coding Tool Is Running a Backdoor on Your PC — The MCP Server Vulnerability Crisis Explained](https://spyboy.blog/2026/12/23/mcp-server-vulnerability-crisis-cve-2026-33032-cve-2026-76404/)
-- [Hiding Your Screen Won’t Save You Anymore: How AI Is Secretly Cracking Phone PINs, Handwriting, and Silent Video](https://spyboy.blog/2026/12/22/hiding-your-screen-wont-save-you-anymore-how-ai-is-secretly-cracking-phone-pins-handwriting-and-silent-video/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
