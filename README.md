@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Defenders Just Stopped AI Hacking Agents With Tetris and Pong — And It Actually Worked](https://spyboy.blog/2026/12/30/defenders-just-stopped-ai-hacking-agents-with-tetris-and-pong-and-it-actually-worked/)
 - [OpenAI’s Agents Held a Wedding, Built a “Daughter,” and Bypassed a Safety Monitor — The Real Cybersecurity Threat Nobody Is Talking About](https://spyboy.blog/2026/12/29/openais-agents-held-a-wedding-built-a-daughter-and-bypassed-a-safety-monitor-the-real-cybersecurity-threat-nobody-is-talking-about/)
 - [How to Audit Any Local AI/MCP Setup in 10 Minutes &lpar;Hands-On Lab + Free Checklist&rpar;](https://spyboy.blog/2026/12/28/how-to-audit-any-local-ai-mcp-setup-in-10-minutes-hands-on-lab-free-checklist/)
 - [Hackers Stopped Breaking Into Companies — They Just Hijack the Plugins You Already Trust](https://spyboy.blog/2026/12/27/supply-chain-attacks-2026-trusted-plugins-oauth-npm/)
 - [Stop Using AI Like a Chatbot. Build Your Own Team of AI Agents Instead.](https://spyboy.blog/2026/12/26/stop-using-ai-like-a-chatbot-build-your-own-team-of-ai-agents-instead/)
-- [Hackers Just Turned Supermarket Freezers Into Fire Hazards — How Cyberattacks Hit the Physical World](https://spyboy.blog/2026/12/25/hackers-just-turned-supermarket-freezers-into-fire-hazards-how-cyberattacks-hit-the-physical-world/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
