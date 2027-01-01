@@ -81,11 +81,11 @@ The bot comes with OSINT tools and commands that can assist people in various wa
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [That Viral $5 Chip on GitHub Can Kill Wi-Fi, Bluetooth &amp; Drones — Inside the ESP32-BlueJammer Craze](https://spyboy.blog/2027/01/01/esp32-bluejammer-explained-2-4ghz-jamming-risks-defense/)
 - [Your Website Could Be Hacked Before a Single Line of Code Runs — The PHP2Shell Crisis Explained](https://spyboy.blog/2026/12/31/php2shell-cve-2026-109618-cve-2026-109619-explained/)
 - [Defenders Just Stopped AI Hacking Agents With Tetris and Pong — And It Actually Worked](https://spyboy.blog/2026/12/30/defenders-just-stopped-ai-hacking-agents-with-tetris-and-pong-and-it-actually-worked/)
 - [OpenAI’s Agents Held a Wedding, Built a “Daughter,” and Bypassed a Safety Monitor — The Real Cybersecurity Threat Nobody Is Talking About](https://spyboy.blog/2026/12/29/openais-agents-held-a-wedding-built-a-daughter-and-bypassed-a-safety-monitor-the-real-cybersecurity-threat-nobody-is-talking-about/)
 - [How to Audit Any Local AI/MCP Setup in 10 Minutes &lpar;Hands-On Lab + Free Checklist&rpar;](https://spyboy.blog/2026/12/28/how-to-audit-any-local-ai-mcp-setup-in-10-minutes-hands-on-lab-free-checklist/)
-- [Hackers Stopped Breaking Into Companies — They Just Hijack the Plugins You Already Trust](https://spyboy.blog/2026/12/27/supply-chain-attacks-2026-trusted-plugins-oauth-npm/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://spyboy.blog/)
